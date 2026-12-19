@@ -53,7 +53,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,var(--v10),var(--v20) 5
 section{padding:90px 0}
 h2{font:800 clamp(1.8rem,3.4vw,2.6rem)/1.1 var(--head);letter-spacing:-.015em;margin:0 0 14px}
 .sub{color:var(--muted);margin:0 0 40px;max-width:58ch}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;transition:transform .25s,border-color .25s}
 .card:hover{transform:translateY(-6px);border-color:var(--c)}
 .card svg{width:42px;height:42px;stroke:var(--c);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
@@ -64,6 +64,7 @@ h2{font:800 clamp(1.8rem,3.4vw,2.6rem)/1.1 var(--head);letter-spacing:-.015em;ma
 .term .bar{display:flex;gap:7px;padding:11px 14px;background:#0B1D33}
 .term .bar i{width:11px;height:11px;border-radius:50%;background:var(--v30)}.term .bar i:nth-child(2){background:var(--v20)}.term .bar i:nth-child(3){background:var(--v10)}
 .term pre{margin:0;padding:18px;min-height:230px;white-space:pre-wrap;color:#BFE8F5}
+.lv{margin-top:26px}.lv h3{font:700 1.05rem var(--head);margin:0 0 14px}.lv div.row{margin-bottom:14px}.lv .t{display:flex;justify-content:space-between;font-size:.97rem;margin-bottom:6px}.lv .track{height:8px;border-radius:99px;background:var(--line);overflow:hidden}.lv .fill{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--v10),var(--v20));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}.lv.in .fill{width:var(--w)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .chip{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:var(--panel);font-weight:500;transition:transform .2s,border-color .2s,color .2s;cursor:default}
 .chip:hover{transform:translateY(-3px) scale(1.04);border-color:var(--c);color:var(--c)}
@@ -135,10 +136,12 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
   <h2 class="rv">Ce que je fais</h2>
   <p class="sub rv">Du câble au navigateur : je configure les réseaux, administre les systèmes et construis les sites.</p>
   <div class="cards">
-    <div class="card rv" style="--c:var(--v10)"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg><h3>Réseaux</h3><p>LAN, routeurs, switches et VLAN configurés sous Cisco Packet Tracer.</p></div>
+    <div class="card rv" style="--c:var(--v10)"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg><h3>Réseaux</h3><p>LAN, routeurs, switches, VLAN, routage et adressage IP sous Cisco Packet Tracer.</p></div>
     <div class="card rv" style="--c:var(--v20)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01"/></svg><h3>Systèmes</h3><p>Windows Server et Active Directory : utilisateurs, groupes, postes clients.</p></div>
-    <div class="card rv" style="--c:var(--v30)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg><h3>Sites web</h3><p>Sites vitrines et sites dynamiques, adaptés au mobile.</p></div>
-    <div class="card rv" style="--c:var(--v10)"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg><h3>Applications web</h3><p>Applications React avec recherche, filtres et panier.</p></div>
+    <div class="card rv" style="--c:var(--v30)"><svg viewBox="0 0 24 24"><path d="M3 8h13v8H3zM16 11l5-3v8l-5-3z"/></svg><h3>Installations</h3><p>Caméras de surveillance et répéteurs Wi-Fi pour sécuriser et étendre la couverture.</p></div>
+    <div class="card rv" style="--c:var(--v10)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg><h3>Sites web</h3><p>Sites vitrines et sites dynamiques, adaptés au mobile.</p></div>
+    <div class="card rv" style="--c:var(--v20)"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg><h3>Applications web</h3><p>PHP (Laravel), React, Node.js et Java : recherche, filtres, panier, données.</p></div>
+    <div class="card rv" style="--c:var(--v30)"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 003-3c0-6-3.5-11-8-11z"/><path d="M7.5 11h.01M10 7.5h.01M15 8h.01"/></svg><h3>Design graphique</h3><p>Logos et chartes graphiques pour des clients ou des associations.</p></div>
   </div>
 </div></section>
 
@@ -146,13 +149,17 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
   <div>
     <h2 class="rv">Compétences</h2>
     <p class="sub rv" style="margin-bottom:26px">Survolez une compétence pour la mettre en lumière.</p>
-    <div class="group rv" style="--c:var(--v10)"><h3>Réseaux</h3><div class="chips" style="margin-top:8px"><span class="chip">Cisco Packet Tracer</span><span class="chip">LAN</span><span class="chip">Routeurs</span><span class="chip">Switches</span><span class="chip">VLAN</span></div></div>
+        <div class="group rv" style="--c:var(--v10)"><h3>Réseaux</h3><div class="chips" style="margin-top:8px"><span class="chip">Cisco Packet Tracer</span><span class="chip">LAN</span><span class="chip">VLAN</span><span class="chip">Routage</span><span class="chip">Adressage IP</span><span class="chip">Routeurs</span><span class="chip">Switches</span></div></div>
     <div class="group rv" style="--c:var(--v20)"><h3>Systèmes</h3><div class="chips" style="margin-top:8px"><span class="chip">Windows</span><span class="chip">Active Directory</span><span class="chip">VMware</span><span class="chip">Ubuntu (notions)</span><span class="chip">Kali Linux (notions)</span></div></div>
-    <div class="group rv" style="--c:var(--v30)"><h3>Développement web</h3><div class="chips" style="margin-top:8px"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Vite</span></div></div>
+    <div class="group rv" style="--c:var(--v30)"><h3>Développement web</h3><div class="chips" style="margin-top:8px"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Node.js</span><span class="chip">PHP (Laravel)</span><span class="chip">Java</span></div></div>
+    <div class="group rv" style="--c:var(--v10)"><h3>Design graphique</h3><div class="chips" style="margin-top:8px"><span class="chip">Logo</span><span class="chip">Charte graphique</span></div></div>
   </div>
+  <div>
   <div class="term rv" aria-label="Exemple de configuration d’un VLAN sur un switch Cisco">
     <div class="bar"><i></i><i></i><i></i></div>
     <pre id="term"></pre>
+  </div>
+<div class="lv rv"><h3>Niveau par domaine</h3><div class="row"><div class="t"><span>Caméras de surveillance</span><span>85%</span></div><div class="track"><span class="fill" style="--w:85%"></span></div></div><div class="row"><div class="t"><span>Répéteurs Wi-Fi</span><span>85%</span></div><div class="track"><span class="fill" style="--w:85%"></span></div></div><div class="row"><div class="t"><span>Cisco Packet Tracer, VLAN</span><span>70%</span></div><div class="track"><span class="fill" style="--w:70%"></span></div></div><div class="row"><div class="t"><span>Création de sites web</span><span>75%</span></div><div class="track"><span class="fill" style="--w:75%"></span></div></div><div class="row"><div class="t"><span>Design graphique</span><span>80%</span></div><div class="track"><span class="fill" style="--w:80%"></span></div></div></div>
   </div>
 </div></section>
 
@@ -164,6 +171,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
     <button class="tab" role="tab" aria-selected="false" data-f="res">Réseaux</button>
     <button class="tab" role="tab" aria-selected="false" data-f="sys">Systèmes</button>
     <button class="tab" role="tab" aria-selected="false" data-f="web">Web</button>
+    <button class="tab" role="tab" aria-selected="false" data-f="des">Design</button>
   </div>
   <div class="projs">
     <article class="proj big rv" data-c="sys" style="--c:var(--v30)">
@@ -171,16 +179,28 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem;border-top:1px sol
       <div class="body"><span class="tag">Mémoire de fin de cycle · en cours</span><h3>Audit de sécurité Active Directory</h3><p>Projet de soutenance de 3e année. J’analyse la sécurité d’un environnement Windows Active Directory pour repérer les faiblesses de configuration et proposer des corrections.</p></div>
     </article>
     <article class="proj rv" data-c="web" style="--c:var(--v20)">
+      <div class="shot"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg><img src="images/sites-web.png" alt="Capture de sites et applications web" onerror="this.remove()"></div>
+      <div class="body"><span class="tag">PHP (Laravel) · React · Node.js · Java</span><h3>Sites et applications web</h3><p>Développement de sites et d’applications web avec PHP (Laravel), React, Node.js et Java.</p></div>
+    </article>
+    <article class="proj rv" data-c="web" style="--c:var(--v10)">
       <div class="shot"><svg viewBox="0 0 24 24"><path d="M6 6h15l-2 9H8zM6 6L5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><img src="images/boutique.png" alt="Capture de la boutique en ligne en React" onerror="this.remove()"></div>
-      <div class="body"><span class="tag">React · TP</span><h3>Boutique en ligne</h3><p>Appareils Apple et tech livrés à Dakar : recherche, tri, filtres par catégorie et panier.</p><!-- Remplacez par l'adresse Vercel de votre boutique --><a href="https://portfolio-sigma-ochre-2xwukmdcak.vercel.app" target="_blank" rel="noopener">Voir la boutique</a></div>
+      <div class="body"><span class="tag">React · TP</span><h3>Boutique en ligne</h3><p>Appareils Apple et tech livrés à Dakar : recherche, tri, filtres par catégorie et panier.</p><a href="https://portfolio-sigma-ochre-2xwukmdcak.vercel.app" target="_blank" rel="noopener">Voir la boutique</a></div>
     </article>
     <article class="proj rv" data-c="res" style="--c:var(--v10)">
-      <div class="shot"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg><img src="images/packet-tracer.png" alt="Capture du réseau LAN sous Packet Tracer" onerror="this.remove()"></div>
-      <div class="body"><span class="tag">Cisco Packet Tracer</span><h3>Réseau LAN avec VLAN</h3><p>Routeur, switches et VLAN configurés pour isoler les services d’un réseau.</p></div>
+      <div class="shot"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg><img src="images/packet-tracer.png" alt="Capture de la simulation de réseau d’entreprise" onerror="this.remove()"></div>
+      <div class="body"><span class="tag">Cisco Packet Tracer</span><h3>Simulation de réseau d’entreprise</h3><p>Configuration de VLAN, routage et adressage IP avec Cisco Packet Tracer.</p></div>
     </article>
-    <article class="proj rv" data-c="sys" style="--c:var(--v20)">
+    <article class="proj rv" data-c="res" style="--c:var(--v20)">
+      <div class="shot"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg><img src="images/mini-reseau.png" alt="Capture du mini-réseau local" onerror="this.remove()"></div>
+      <div class="body"><span class="tag">LAN</span><h3>Mini-réseau local</h3><p>Installation d’un réseau LAN avec partage de fichiers et accès Internet.</p></div>
+    </article>
+    <article class="proj rv" data-c="sys" style="--c:var(--v30)">
       <div class="shot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01"/></svg><img src="images/vmware.png" alt="Capture du laboratoire VMware serveur et client" onerror="this.remove()"></div>
       <div class="body"><span class="tag">VMware · Windows</span><h3>Laboratoire serveur et client</h3><p>Deux machines virtuelles interconnectées : un serveur et un client pour créer et gérer des utilisateurs.</p></div>
+    </article>
+    <article class="proj rv" data-c="des" style="--c:var(--v10)">
+      <div class="shot"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 003-3c0-6-3.5-11-8-11z"/><path d="M7.5 11h.01M10 7.5h.01M15 8h.01"/></svg><img src="images/identite.png" alt="Exemple d’identité visuelle" onerror="this.remove()"></div>
+      <div class="body"><span class="tag">Design graphique</span><h3>Identité visuelle</h3><p>Création d’un logo et d’une charte graphique pour un client ou une association.</p></div>
     </article>
   </div>
 </div></section>
